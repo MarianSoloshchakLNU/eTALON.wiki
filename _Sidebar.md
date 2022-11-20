@@ -1,7 +1,7 @@
 ## Опис продукту
 * [Functional & Non Functional Requirement](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Functional-&-Non-Functional-Requirement)
 * [UML](https://github.com/MarianSoloshchakLNU/eTALON/wiki/UML)
-* 
+* [Identity Management](https://github.com/MarianSoloshchakLNU/eTALON/wiki/UML)
 ## Архітектура
 * [Architecture](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Architecture)
 ## Concurrency Patterns usage

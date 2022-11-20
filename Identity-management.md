@@ -9,4 +9,4 @@ The login module gives a measure for user to login with email and password. If t
 
 This project use Firebase Authentication which provides backend services, easy-to-use SDKs, and ready-made UI libraries to authenticate users to your app. Normally, it would take you months to set up your own authentication system. And even after that, you would need to keep a dedicated team to maintain that system. But if you use Firebase, you can set up the entire system in under 10 lines of code that will handle everything for you, including complex operations like account merging.
 
-![image](https://user-images.githubusercontent.com/116181750/202925071-3d1629e9-cead-4eab-a152-b0885dc62494.png)
+![image](https://user-images.githubusercontent.com/116181750/202925411-929ddbb9-5175-49da-ac37-88695b4c6d86.png)

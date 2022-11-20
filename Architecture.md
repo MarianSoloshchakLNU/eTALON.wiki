@@ -1,9 +1,11 @@
-# Overview
+# Architecture
 
-The System Design is based on web application design which is compact for mobile browser
-which allows users to chat remotely and get connected with others. This system design contains
-main modules such as app.js which includes login module register module and Home module
-where users are landed once they login securely. We briefly explain these modules below.
+This project is Serverless single-page application. 
+It uses a combination of technologies. These technologies include:
+ - single-page applications (SPAs) written in Ract.JS that provide the graphical user-interface to users,
+ - a static file host to serve the JavaScript, CSS and HTML files necessary for the SPA (Firebase storage)
+ - a cloud-based database that the SPA connects to directly, and finally (Firebase firestore)
+ - a functions-as-a-service provider that runs secure functions on a server (Firebase functions)
 
 ***
 ![system_architecture](https://user-images.githubusercontent.com/38432812/202924193-c1707873-408b-4280-b02f-e548909b322a.jpg)

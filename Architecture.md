@@ -1,4 +1,4 @@
-# System Architecture
+# Overview
 
 This application support division between client and server using Angular and .Net Core in each side correspondingly. A single-page application (SPA) is used to make the website feel more like a native app.
 

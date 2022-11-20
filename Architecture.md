@@ -1,4 +1,3 @@
-# Architecture
 
 This project is Serverless single-page application. 
 It uses a combination of technologies. These technologies include:

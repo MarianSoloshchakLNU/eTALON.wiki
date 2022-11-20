@@ -6,6 +6,8 @@ It uses a combination of technologies. These technologies include:
  - a cloud-based database that the SPA connects to directly, and finally (Firebase firestore)
  - a functions-as-a-service provider that runs secure functions on a server (Firebase functions)
 
+WebSocket is the communication protocol between client apps and server. It has been used for synchronous and asynchronous communication as well.
+
 ***
 ![system_architecture](https://user-images.githubusercontent.com/38432812/202924193-c1707873-408b-4280-b02f-e548909b322a.jpg)
 

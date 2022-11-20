@@ -1,3 +1,8 @@
-Опис продукту
+## Опис продукту
 * [Functional & Non Functional Requirement](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Functional-&-Non-Functional-Requirement)
 * [UML](https://github.com/MarianSoloshchakLNU/eTALON/wiki/UML)
+* 
+## Архітектура
+* [Architecture](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Architecture)
+## Concurrency Patterns usage
+* [Concurrency Patterns usage](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Concurrency-Patterns-usage)

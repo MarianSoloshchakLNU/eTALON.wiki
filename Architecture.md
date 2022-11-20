@@ -1,10 +1,12 @@
 
 This project is Serverless single-page application. 
 It uses a combination of technologies. These technologies include:
- - single-page applications (SPAs) written in Ract.JS that provide the graphical user-interface to users,
+ - single-page applications (SPAs) written in Ract.JS that provide the graphical user-interface to users (Web App)
  - a static file host to serve the JavaScript, CSS and HTML files necessary for the SPA (Firebase storage)
  - a cloud-based database that the SPA connects to directly, and finally (Firebase firestore)
  - a functions-as-a-service provider that runs secure functions on a server (Firebase functions)
+ - authentication provider which allow manage and authorise users (Firebase authentication)
+ - hosting service to host web app (Firebase hosting)
 
 **WebSocket** is the communication protocol between client apps and server. It has been used for synchronous and asynchronous communication as well.
 

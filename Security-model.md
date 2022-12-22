@@ -54,7 +54,8 @@
 | Database Read User | The database user account used to access the database for reading access.
 | Database Read/Write User | The database user account is used to access the database for read and write access.
 
-
+## Data Flow Diagram
+![Data Flow Diagram](https://user-images.githubusercontent.com/44254379/209216794-3428f209-678d-4434-b2df-f9f825609225.png)
 
 ## Mitigation categories
 

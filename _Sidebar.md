@@ -10,6 +10,8 @@
 * [Data Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Data-model)
 ## Security Model
 * [Security Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Security-model)
+## Deployment Model
+* [Deployment Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Deployment-model)
 ## Analytics Model
 * [Analytics Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Analytics-model)
 ## Monitoring & Alerting Model

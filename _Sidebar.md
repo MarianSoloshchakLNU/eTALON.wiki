@@ -6,3 +6,5 @@
 * [Architecture](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Architecture)
 ## Concurrency Patterns usage
 * [Concurrency Patterns usage](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Concurrency-Patterns-usage)
+## Data Model
+* [Data Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Data-model)

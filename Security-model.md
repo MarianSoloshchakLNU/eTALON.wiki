@@ -1,6 +1,45 @@
 # Security model
-## Threat Model
-| Measure | Importance and description |
+## Threat Model Information
+**Application Version:** 1.0
+
+**Description:** Web chat app for users, that provides an easy-to-use experience. Find friends, create group chats, and communicate. As this is the first version of the web app, the functionality will be limited for now. We are working on updates, right now and will deliver it to you soon.
+
+**Document Owner:** Denys Rudyk
+**Participants:** Andrii Pryima
+**Reviewer:** Marian Soloshchak
+
+## External Dependencies
+| Dependency | Description |
+| --- | --- |
+| Firestore | Similar to how Firebase Authentication makes it easy for you to authenticate your users, Firebase Security Rules for Cloud Storage makes it easy for you to authorize users and validate requests. Cloud Storage Security Rules manage the complexity for you by allowing you to specify path based permissions. In just a few lines of code, you can write authorization rules that restrict Cloud Storage requests to a certain user or limit the size of an upload. |
+| Firebase | Firebase is an app development platform that helps you build and grow apps and games users love. Backed by Google and trusted by millions of businesses around the world. |
+
+## Entry Points
+
+| Name | Description | Trust Levels
+| -- | -- | -- |
+| HTTPS Port | The web chat app website will be only accessible via login flow. All pages within the chat app are layered on this entry point. | Anonymous Web User, User with Valid Login Credentials, User with Invalid Login Credentials |
+| Login Page | Users, that are already registered, or want to? must log in to the web chat app website before they can carry out any of the use cases. | Anonymous Web User, User with Login Credentials, User with Invalid Login Credentials |
+| Login Function | The login function accepts user-supplied credentials and compares them with those in the database. | User with Valid Login Credentials, User with Invalid Login Credentials |
+| Chat app home page | The home page for the web chat app website is the entry point for all users. | User with Valid Login Credentials |
+
+## Assets
+
+| Name | Description | Trust Levels |
+| -- | -- | -- |
+| Users with Valid Login Credentials | Assets relating to users with Valid Login Credentials. |  |
+| User Login Details | The login credentials that a user will use to log into the chat web app. | User with Valid Login Credentials, Database Server Administrator, web server User Process, Database Read User, Database Read/Write User |
+| Personal Data | The web chat app website will store personal information relating to the users. | Database Server Administrator, Website Administrator, web server User Process, Database Read User, Database Read/Write User |
+| System | Assets relating to the underlying system. |  |
+| Availability of Web chat app | The web chat app website should be available 24 hours a day and can be accessed by all users. | Database Server Administrator, Website Administrator |
+| Ability to Execute Code as a web server User | This is the ability to execute source code on the web server as a web server user. | Website Administrator, web server User Process |
+| Ability to Execute SQL as a Database Read User | This is the ability to execute SQL select queries on the database, and thus retrieve any information stored within the Web chat app database. | Database Server Administrator, Database Read User, Database Read/Write User |
+| Ability to Execute SQL as a Database Read/Write User | This is the ability to execute SQL. Select, insert, and update queries on the database and thus have read and write access to any information stored within the College Library database. | Database Server Administrator, Database Read/Write User |
+| Website | Assets relating to the web chat app website. |  |
+| Login Session | This is the login session of a user to the Web chat app website. | User with Valid Login Credentials |
+| Access to the Database Server | Access to the database server allows you to administer the database, giving you full access to the database users and all data contained within the database. | Database Server Administrator |
+| Ability to Create Users | The ability to create users would allow an individual to create new users on the system. | Website Administrator |
+| Access to Audit Data | The audit data shows all auditable events that occurred within the Web chat application by all users. | Website Administrator |
 
 ## Mitigation categories
 

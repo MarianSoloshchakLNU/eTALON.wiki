@@ -12,3 +12,5 @@
 * [Security Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Security-model)
 ## Analytics Model
 * [Analytics Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Analytics-model)
+## Monitoring & Alerting Model
+* [Monitoring & Alerting Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Monitoring-&-Alerting)

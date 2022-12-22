@@ -8,3 +8,5 @@
 * [Concurrency Patterns usage](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Concurrency-Patterns-usage)
 ## Data Model
 * [Data Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Data-model)
+## Security Model
+* [Security Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Security-model)

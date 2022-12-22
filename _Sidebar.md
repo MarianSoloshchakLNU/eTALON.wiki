@@ -8,6 +8,8 @@
 * [Concurrency Patterns usage](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Concurrency-Patterns-usage)
 ## Data Model
 * [Data Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Data-model)
+## Resiliency Model
+* [Resiliency Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Resiliency-model)
 ## Security Model
 * [Security Model](https://github.com/MarianSoloshchakLNU/eTALON/wiki/Security-model)
 ## Deployment Model

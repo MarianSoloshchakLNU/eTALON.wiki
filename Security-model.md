@@ -34,12 +34,27 @@
 | Availability of Web chat app | The web chat app website should be available 24 hours a day and can be accessed by all users. | Database Server Administrator, Website Administrator |
 | Ability to Execute Code as a web server User | This is the ability to execute source code on the web server as a web server user. | Website Administrator, web server User Process |
 | Ability to Execute SQL as a Database Read User | This is the ability to execute SQL select queries on the database, and thus retrieve any information stored within the Web chat app database. | Database Server Administrator, Database Read User, Database Read/Write User |
-| Ability to Execute SQL as a Database Read/Write User | This is the ability to execute SQL. Select, insert, and update queries on the database and thus have read and write access to any information stored within the College Library database. | Database Server Administrator, Database Read/Write User |
+| Ability to Execute SQL as a Database Read/Write User | This is the ability to execute SQL. Select, insert, and update queries on the database and thus have read and write access to any information stored within the chat app database. | Database Server Administrator, Database Read/Write User |
 | Website | Assets relating to the web chat app website. |  |
 | Login Session | This is the login session of a user to the Web chat app website. | User with Valid Login Credentials |
 | Access to the Database Server | Access to the database server allows you to administer the database, giving you full access to the database users and all data contained within the database. | Database Server Administrator |
 | Ability to Create Users | The ability to create users would allow an individual to create new users on the system. | Website Administrator |
 | Access to Audit Data | The audit data shows all auditable events that occurred within the Web chat application by all users. | Website Administrator |
+
+## Trust Levels
+
+| Name | Description |
+| -- | -- |
+| Anonymous Web User | A user who has connected to the web chat app but has not provided valid credentials.
+| User with Valid Login Credentials | A user who has connected to the web chat app and has logged in using valid login credentials. |
+| User with Invalid Login Credentials | A user who has connected to the web chat app and is attempting to log in using invalid login credentials. |
+| Database Server Administrator | The database server administrator has read and write access to the database that is used by the web chat app. |
+| Website Administrator | The Website administrator can configure the web chat app. |
+| Web server User Process | This is the process/user that the web server executes code as and authenticates itself against the database server as.
+| Database Read User | The database user account used to access the database for reading access.
+| Database Read/Write User | The database user account is used to access the database for read and write access.
+
+
 
 ## Mitigation categories
 
